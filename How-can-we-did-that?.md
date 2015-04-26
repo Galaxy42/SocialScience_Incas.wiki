@@ -6,4 +6,4 @@ What we do is, de created the presentation there and then se exported it onto HT
 
 We hope that anybody that likes it would have fun watching it.
 
-                             Miguh Ruiz
+Miguh Ruiz
